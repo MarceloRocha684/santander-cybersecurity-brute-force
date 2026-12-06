@@ -39,3 +39,29 @@ O ambiente foi configurado utilizando duas máquinas virtuais no VirtualBox, con
 ## ⚠️ Aviso ético
 
 Todos os testes foram realizados exclusivamente em um ambiente de laboratório autorizado, isolado e destinado ao aprendizado de cibersegurança.
+
+
+## 🌐 Configuração e validação da rede
+
+As máquinas virtuais foram configuradas no VirtualBox utilizando uma rede Host-only, permitindo a comunicação entre o Kali Linux e o Metasploitable 2 em um ambiente controlado.
+
+### Validação da conectividade
+
+Para verificar a comunicação entre as máquinas, foram utilizados os seguintes comandos:
+
+- `ip a` — Identificação dos endereços IP.
+- `ip link show` — Verificação das interfaces de rede.
+- `ping -c 4 192.168.56.101` — Teste de comunicação com o Metasploitable 2.
+
+### Dificuldades encontradas
+
+Durante a configuração do laboratório, foram identificados alguns problemas:
+
+- Erro no caminho dos arquivos da máquina virtual.
+- Ausência de endereço IPv4 no Kali Linux.
+- Conflito de endereços IP entre as máquinas.
+- Falhas de conexão com o serviço FTP.
+
+Após o diagnóstico e a correção das configurações de rede, foi possível estabelecer a comunicação entre as máquinas virtuais.
+
+Essa etapa contribuiu para o desenvolvimento de conhecimentos práticos sobre endereçamento IP, interfaces de rede e resolução de problemas de conectividade.
