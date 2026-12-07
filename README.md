@@ -80,7 +80,7 @@ Essa etapa contribuiu para o desenvolvimento de conhecimentos práticos sobre en
 <img width="800" alt="Erro login DVWA" src="https://github.com/user-attachments/assets/5f149dc7-99d7-4bc2-8978-a28c29a18979" />
 
 
-<img width="800" alt="Automatizacao Hydra DVWA" src="https://github.com/user-attachments/assets/db4f8345-beed-4576-b830-b7c9d632c917" />
+<img width="800" alt="Automatizacao Hydra DVWA" src="https://github.com/user-attachments/assets/f330888f-b3ac-4497-a20a-ee4b6cd16a7a" />
 
 
 <img width="800" alt="Configuracao Low DVWA" src="https://github.com/user-attachments/assets/0c79cb98-0b62-46d5-97c3-ae4952a30332" />
