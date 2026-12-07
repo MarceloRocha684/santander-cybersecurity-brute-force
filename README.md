@@ -1,6 +1,6 @@
 
 
-# 🔐 Simulação de Ataques de Força Bruta com Kali Linux e Medusa
+# 🔐 Simulação de Ataques de Força Bruta com Kali Linux, Medusa e Hydra
 
 ## 📖 Sobre o projeto
 
